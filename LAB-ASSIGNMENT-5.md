@@ -33,3 +33,24 @@
 **After sign in the page is redirected to home page which shows the current location of yours with the image you have uploaded...**
 
 ![imae5](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%205/Documentation/Images/Image5.png)
+
+
+# ANDROID WEAR MAP - SMART WATCH APPLICATION
+
+![smart1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%205/Documentation/Images/smartwatch.png)
+
+**Smartwatch google locate me..**
+
+
+![Smart1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%205/Documentation/Images/Smartwatch1.png)
+
+**Smartwatch home..**
+
+![Smart1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%205/Documentation/Images/Smartwatch2.png)
+
+**Smartwatch app exit..**
+
+![Smart1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%205/Documentation/Images/Smartwatch3.png)
+
+
+
