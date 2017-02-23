@@ -42,15 +42,17 @@
 **Smartwatch google locate me..**
 
 
-![Smart1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%205/Documentation/Images/Smartwatch1.png)
+![aaaa](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%205/Documentation/Images/Smartwatch1.JPG)
+
+
 
 **Smartwatch home..**
 
-![Smart1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%205/Documentation/Images/Smartwatch2.png)
+![33333333](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%205/Documentation/Images/Smartwatch2.JPG)
 
 **Smartwatch app exit..**
 
-![Smart1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%205/Documentation/Images/Smartwatch3.png)
+![bbb](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%205/Documentation/Images/Smartwatch3.JPG)
 
 
 
