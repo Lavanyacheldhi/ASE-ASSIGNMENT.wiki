@@ -27,6 +27,8 @@ d. Game
 
 3.)Game with head tracking  
 
+Application home page
+
 
 
 **2) Create an innovative application and deploy it on smart watch emulator.**
