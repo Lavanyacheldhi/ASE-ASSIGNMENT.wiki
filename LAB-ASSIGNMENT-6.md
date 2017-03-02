@@ -29,7 +29,7 @@ d. Game
 
 
 
-**2) Create an innovative application and deploy it on smart watch emulator. **
+**2) Create an innovative application and deploy it on smart watch emulator.**
 
 Done this in previous assignment so i am attaching the link
 
