@@ -26,3 +26,11 @@ d. Game
 2.)360 video viewer
 
 3.)Game with head tracking  
+
+
+
+**2) Create an innovative application and deploy it on smart watch emulator. **
+
+Done this in previous assignment so i am attaching the link
+
+[SMART WATCH APP LINK](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/wiki/LAB-ASSIGNMENT-5)
