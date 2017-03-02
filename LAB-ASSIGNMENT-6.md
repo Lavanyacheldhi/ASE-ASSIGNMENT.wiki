@@ -29,6 +29,13 @@ d. Game
 
 Application home page
 
+![home](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%206/Documentation/ApplicationHome.jpg)
+
+**Image with spatial audio**
+
+![audio 1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%206/Documentation/Audio%201.jpeg)
+
+![audio 2](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%206/Documentation/Audio%202.jpeg)
 
 
 **2) Create an innovative application and deploy it on smart watch emulator.**
