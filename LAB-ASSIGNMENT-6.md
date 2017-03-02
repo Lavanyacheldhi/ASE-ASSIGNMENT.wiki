@@ -27,6 +27,10 @@ d. Game
 
 3.)Game with head tracking  
 
+Appication icon
+
+![icon](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%206/Documentation/VR360.jpeg)
+
 Application home page
 
 ![home](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%206/Documentation/ApplicationHome.jpg)
