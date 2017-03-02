@@ -37,6 +37,19 @@ Application home page
 
 ![audio 2](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%206/Documentation/Audio%202.jpeg)
 
+**Game**
+
+![game1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%206/Documentation/Game1.jpg)
+
+
+![game2](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%206/Documentation/Game2.jpg)
+
+**360 video viewer
+
+![video 1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%206/Documentation/Video%201.jpeg)
+
+![video 2](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%206/Documentation/Video%202.jpeg)
+
 
 **2) Create an innovative application and deploy it on smart watch emulator.**
 
