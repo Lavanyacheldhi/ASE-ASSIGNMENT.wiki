@@ -47,6 +47,4 @@ New users can register from home page or login page (New Users Register Here). T
 
 In the side-menu if the user clicks on Settings he will be redirected to Settings page where he can either update account details or delete account. Also if the user clicks on Logout the session will close and he will be again redirected to home page.
 
-![s1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/SideMenu.jpg)   ![p1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/Profile.jpg)
-
 
