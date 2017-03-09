@@ -17,3 +17,13 @@ The application my@ConnectFriends is a Chat Application where user can add frien
 
 This application contains mainly Login and Registration Page, Home Page where user can manage Friends. The in-detail view of application is explained below.
 
+**WIRE FRAMES:**
+
+![wireframe](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/wireframes.JPG)
+
+Initially the user can Login /Register from Home Page. Once the user clicks on Login button he will be redirected to Login page, where user has to enter email id or password for successful login.
+
+**Web View:**
+
+![web home](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/WebHome.jpg)![login](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/Weblogin.jpg)
+
