@@ -25,5 +25,28 @@ Initially the user can Login /Register from Home Page. Once the user clicks on L
 
 **Web View:**
 
-![web home](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/WebHome.jpg)![login](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/Weblogin.jpg)
+![web1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/web1.JPG)
+
+**Android view**
+
+![Android home](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/android1.JPG)
+
+In the login page if the user has not entered any values or entered invalid email id then the validation will be thrown to user.
+
+![web2](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/web2.JPG)
+
+New users can register from home page or login page (New Users Register Here). The user can to enter Name,Email Id,Password for successful user creation. If the user has not entered any details then validation will be thrown.
+
+**Web View:**
+
+![web3](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/web3.JPG)
+
+**Android View:**
+
+![ar](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/Android%20Reg.jpg)
+
+In the side-menu if the user clicks on Settings he will be redirected to Settings page where he can either update account details or delete account. Also if the user clicks on Logout the session will close and he will be again redirected to home page.
+
+![s1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/SideMenu.jpg)   ![p1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/Profile.jpg)
+
 
