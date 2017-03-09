@@ -45,6 +45,38 @@ New users can register from home page or login page (New Users Register Here). T
 
 ![ar](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/Android%20Reg.jpg)
 
+Once the user logs in successfully then he will be redirected to Home page where the user can search/add new friends. If the user clicks on Add New Friends, by entering friends details he can add new friends.
+
+**Web View:**
+
+![webv1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/webview1.PNG)
+
+**Android View:**
+
+![hv1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/homeview1.PNG)
+
 In the side-menu if the user clicks on Settings he will be redirected to Settings page where he can either update account details or delete account. Also if the user clicks on Logout the session will close and he will be again redirected to home page.
+
+**Web View:**
+
+![webv2](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/webview2.PNG)
+
+**Android View:**
+
+![hv2](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/homeview2.PNG)
+
+The below are few test cases.
+
+![test](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/TestCases.jpg)
+
+
+
+
+
+
+
+
+
+
 
 
