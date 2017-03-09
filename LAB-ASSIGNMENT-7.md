@@ -45,6 +45,10 @@ New users can register from home page or login page (New Users Register Here). T
 
 ![ar](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/Android%20Reg.jpg)
 
+If the user has selected already existing email id the validation will be thrown, to select other email id.
+
+![regmail](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/WebRegExistEmail.jpg)
+
 Once the user logs in successfully then he will be redirected to Home page where the user can search/add new friends. If the user clicks on Add New Friends, by entering friends details he can add new friends.
 
 **Web View:**
