@@ -59,6 +59,17 @@ Once the user logs in successfully then he will be redirected to Home page where
 
 ![hv1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/homeview1.PNG)
 
+If the user clicks on Search Friends, he will be redirected to a page where all his friends list will be displayed with their availability status.Also if the user wants to get details of single user he has to click on particular friends name, where he will be redirected to a page from which he can call/message/send email to friends.
+
+**Web View:**
+
+![w4](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/web4.JPG)
+
+**Android View:**
+
+![a4](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%207/Documentation/android4.JPG)
+
+
 In the side-menu if the user clicks on Settings he will be redirected to Settings page where he can either update account details or delete account. Also if the user clicks on Logout the session will close and he will be again redirected to home page.
 
 **Web View:**
