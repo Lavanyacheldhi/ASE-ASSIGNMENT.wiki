@@ -7,26 +7,26 @@ Created TWO services on the server side and hosted locally using Apache Tomcat v
 
 ### Service 1
 
-![rupee](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%209/Documentation/usdtoinr.png)
+![rupee](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%209/Documentation/1.png)
 
 ### Service 2
 
-![euro](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%209/Documentation/InrToEur.png)
+![euro](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%209/Documentation/2.png)
 
 ### Mash Up
 
-![mashup1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%209/Documentation/mashup1.png)
+![mashup1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%209/Documentation/3.png)
 
 
-![mashup2](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%209/Documentation/mashup2.png)
+![mashup2](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%209/Documentation/4.png)
 
 ### JSON Output
 
-![json](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%209/Documentation/json.jpeg)
+![json](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%209/Documentation/5.jpeg)
 
 ### WEB PAGE
 
-![home](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%209/Documentation/homepage.png)
+![home](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%209/Documentation/6.png)
 
-![home2](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%209/Documentation/working%20page.jpeg)
+![home2](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%209/Documentation/7.jpeg)
 
