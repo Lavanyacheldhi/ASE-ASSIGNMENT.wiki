@@ -39,3 +39,38 @@ Home Page displays the details of every user registered into the application. he
 Deployment is done by exporting the file in eclipse IDE in .WAR format and uploading the file into AWS- Amazon Web Service platform. This link can be used to access the rest service.
 
 ## Screenshots:
+
+This is landing page of the application
+
+![1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%2010/Documentation/register.png)
+
+Registration results
+
+![2](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%2010/Documentation/register1.png)
+
+Details can be seen in Mlab interface
+
+![3](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%2010/Documentation/mlabview.png)
+
+Update the details
+
+![4](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%2010/Documentation/update.png)
+
+Delete a document
+
+![5](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%2010/Documentation/deleted.png)
+
+Deletion result
+
+![6](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%2010/Documentation/del.png)
+
+Export it to Amazon Web Services
+
+![7](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENT/blob/master/LAB%20ASSIGNMENT%2010/Documentation/tomcat.PNG)
+
+AWS LINK: [AWS LINK](http://sample-env.7fj65ekwpm.us-west-2.elasticbeanstalk.com/)
+
+
+
+
+
